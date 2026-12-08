@@ -4,8 +4,6 @@ This repository contains my professional career portfolio developed during the P
 
 ## GitHub Profile
 
-Add your GitHub profile link here:
-
 https://github.com/Wamburabanda
 
 ## Pinned Repositories
@@ -33,9 +31,7 @@ https://github.com/Wamburabanda/plp-da-a2-rainfall-advisory
 
 ## LinkedIn Capstone Post
 
-Add your LinkedIn post URL here after publishing:
-
-https://www.linkedin.com/
+https://lnkd.in/p/d9bh_amj
 
 ## Author
 
