@@ -49,3 +49,12 @@ As a member of Friends of Pattoh, a student-led community outreach programme, ou
 We were responsible for coordinating literacy support and mentorship activities.
 I worked with team members to organize activities, support children with reading and writing exercises, and engage with teenage girls through mentorship discussions.
 The programme strengthened my teamwork, communication and problem-solving skills while contributing positively to community development.
+## Supporting Recordings
+
+### Mock Interview Recording
+
+https://fathom.video/share/c5TfRcgbqtQwE31yZ6-uRNp5hqCjnS3K
+
+### Capstone Code Walkthrough
+
+https://your-link-here
