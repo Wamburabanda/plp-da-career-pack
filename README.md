@@ -6,30 +6,30 @@ This repository contains my professional career portfolio developed during the P
 
 Add your GitHub profile link here:
 
-https://github.com/YOUR_USERNAME
+https://github.com/Wamburabanda
 
 ## Pinned Repositories
 
 ### Capstone Project
 
-Global Maternal Mortality Analysis: Trends, Regional Disparities and Public Health Prioritisation
+Global Maternal Mortality Analysis
 
 Repository:
-https://github.com/YOUR_USERNAME/plp-capstone-c-michelle-wambura-banda
+https://github.com/Wamburabanda/plp-capstone-c-michelle-banda
 
 ### Assignment Repository 1
 
-PesaPap Growth Analytics
+Gikomba Market Stall Performance Analysis
 
 Repository:
-https://github.com/YOUR_USERNAME/plp-da-a7-pesapap-growth-analytics
+https://github.com/Wamburabanda/plp-da-a1-gikomba-stall-analysis
 
 ### Assignment Repository 2
 
-Duka Electronics Board Report
+County Rainfall and Planting Advisory
 
 Repository:
-https://github.com/YOUR_USERNAME/YOUR_DUKA_REPOSITORY
+https://github.com/Wamburabanda/plp-da-a2-rainfall-advisory
 
 ## LinkedIn Capstone Post
 
@@ -43,4 +43,4 @@ Michelle Wambura Banda
 
 Bachelor of Technology in Medical Engineering
 
-Aspiring Junior Data Analyst
+Junior Data Analyst
